@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Bio-data</title>
+</head>
+<body>
+    <h1>Student Bio-data</h1>
+    
+    <p><b>Name:</b> <u>kaif vhora</u></p>
+    <p><b>Age:22</b> 21</p>
+    <p><b>Course:</b> <i>Bachelor of Computer Science</i></p>
+    <p><b>Grade:</b> <mark>A+</mark></p>
+    <p><b>Special Interest:</b> mysql (Loves c++)</p>
+
+    <h2>Academic Details</h2>
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Year</th>
+            <th>Subject</th>
+            <th>Marks</th>
+        </tr>
+        <tr>
+            <td>2024</td>
+            <td>c++</td>
+            <td>82</td>
+        </tr>
+        <tr>
+            <td>2024</td>
+            <td>dbms</td>
+            <td>63</td>
+        </tr>
+        <tr>
+            <td>2024</td>
+            <td>cloud computing</td>
+            <td>67</td>
+        </tr>
+    </table>
+</body>
+</html>

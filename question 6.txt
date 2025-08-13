@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Example</title>
+</head>
+<body>
+    <h2>Picture</h2>
+    <img src="E:\kaif assignment HTML\desktop-tutorial-ITWD" alt="Sample Image" width="300" height="200">
+</body>
+</html>

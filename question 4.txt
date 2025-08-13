@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Marks Table</title>
+</head>
+<body>
+    <h2>Student Marks</h2>
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Name</th>
+            <th>Marks</th>
+        </tr>
+        <tr>
+            <td>juned</td>
+            <td>52</td>
+        </tr>
+        <tr>
+            <td>jamsed</td>
+            <td>94</td>
+        </tr>
+        <tr>
+            <td>usama</td>
+            <td>56</td>
+        </tr>
+    </table>
+</body>
+</html>
